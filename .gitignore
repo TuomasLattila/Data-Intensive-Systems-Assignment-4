@@ -1,4 +1,4 @@
-*.csv
+sales_data_dictionary.csv
 *.xlsx
 *.env
 *.mp4
